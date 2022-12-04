@@ -24,6 +24,8 @@ Crushing Minerals now outputs a new type of crushed ore: Rocky Crushed Ore! Thes
 ## Dusts
 All **Crushed Ores** can be further crushed into **Dusts**. **Dusts** can be **Melted** into their **Molten Metal** or **Smelted/Blasted** into their **Mineral**
 
-
+# Refining
+**Molten Metals** can be refined in a **Refinery**.
+This separates the **Metal** into two other **Metals** and has a 75% chance to return a crushed variant of the input **Molten Metal**.
 
 
