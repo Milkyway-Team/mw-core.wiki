@@ -21,6 +21,7 @@ Metals can now be crushed into a crushed variant of themselves _plus_ an extra p
 Minerals such as **Coal** and **Sulfur** don't have raw ores and thus wouldn't normally be crushable. _BUT NOW THEY ARE!_
 Crushing Minerals now outputs a new type of crushed ore: Rocky Crushed Ore! These are a pile of shards of the mineral and bits of rocks. They can be **Washed** into Two of their **Mineral** with a chance to get a **Rock Lump** as well. **Rock Lumps** can be compressed into **Gravel**.
 
+## Dusts
 All **Crushed Ores** can be further crushed into **Dusts**. **Dusts** can be **Melted** into their **Molten Metal** or **Smelted/Blasted** into their **Mineral**
 
 
