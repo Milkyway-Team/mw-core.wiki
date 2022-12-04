@@ -18,3 +18,18 @@ The first **Mechanism** you'll encounter on your journey, used to craft **Basic 
 * Schematicannon
 
 The **Basic Mechanism** can be crafted in the **Crafting Table** and later built in a **Sequenced Assembly**
+
+# Copper Mechanism
+An extra **Mechanism** you'll need to make to create **Copper Machinery**, such as:
+* Spout
+* Fluid Tank
+* Item Drain
+* Disenchanter
+* Copier
+* Portable Fluid Interface
+* Hose Pulley
+* Fluid Valve
+* Smart Fluid Pipe
+* Fluid Cell Frame
+
+The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Basic Mechanism** as a base.
