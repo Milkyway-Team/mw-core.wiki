@@ -9,3 +9,5 @@ The **Scorched Alloyer** requires a **Scorched Mechanism** to craft so for early
 
 Alternatively, you can use a **Mechanical Mixer** to mix molten metals with a **Basin** and **Blaze Burner**
 **NOTE:**Only alloys with an input of 2 metals work in the **Basin**. Anything more advanced requires an **Alloyer** or **Smeltery**
+
+
