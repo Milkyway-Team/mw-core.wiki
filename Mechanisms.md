@@ -39,3 +39,5 @@ The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Bas
 Whilst technically not required for progression it is still useful to make. It is used in the creation of the Smeltery.
 ## Scorched Mechanism
 The secondary Tinker's mechanism. Used to make the Foundry or Scorched Alloyer.
+## Action Mechanism
+This mechanism is for weapons and warfare. It is once again, not required for progression but if you want to start conflicts then go ahead and start assembling!
