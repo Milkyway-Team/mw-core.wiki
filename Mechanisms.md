@@ -1,6 +1,6 @@
 Create: Milkyway introduces many **Mechanisms** to make progression harder.
-
-# Basic Mechanism
+# Main Mechanisms
+## Basic Mechanism
 The first **Mechanism** you'll encounter on your journey, used to craft **Basic Machinery**, such as:
 * All Bearings
 * Encased Fan
@@ -19,7 +19,7 @@ The first **Mechanism** you'll encounter on your journey, used to craft **Basic 
 
 The **Basic Mechanism** can be crafted in the **Crafting Table** and later built in a **Sequenced Assembly**
 
-# Copper Mechanism
+## Copper Mechanism
 An extra **Mechanism** you'll need to make to create **Copper Machinery**, such as:
 * Spout
 * Fluid Tank
@@ -33,3 +33,9 @@ An extra **Mechanism** you'll need to make to create **Copper Machinery**, such 
 * Fluid Cell Frame
 
 The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Basic Mechanism** as a base.
+
+# Choice Mechanisms
+## Seared Mechanism
+Whilst technically not required for progression it is still useful to make. It is used in the creation of the Smeltery.
+## Scorched Mechanism
+The secondary Tinker's mechanism. Used to make the Foundry or Scorched Alloyer.
