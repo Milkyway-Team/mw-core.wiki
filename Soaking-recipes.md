@@ -1,13 +1,13 @@
 ## Tutorial
 
-Soaking is a type of "recipe" that is form of dropping the item into the *fluid*, after the process you will get the result
+**Soaking** is a type of *recipe* that is form of dropping the item into the *fluid*, after the process you will get the result
 
-There are 2 conditions that may affect the way how you do the recipe:
+There are 2 **conditions** that may affect the way how you do the **recipe**:
 
 * Will it **consume** the fluid?
 * Will it accept the fluid **source**?
 
-This conditions can be seen upon hovering your mouse into the fluid
+This conditions can be seen upon **hovering** your mouse into the fluid
 
 
 
