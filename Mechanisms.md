@@ -1,5 +1,11 @@
-Create: Milkyway introduces many **Mechanisms** to make progression harder.
+
 # Main Mechanisms
+![This image needs improvement!](https://cdn.discordapp.com/attachments/492425821185769492/1086367401978908792/Milkyway_thing.png)
+
+
+
+Create: Milkyway introduces many **Mechanisms** to make progression harder. This mechanisms will unlock more content
+
 ## Basic Mechanism
 The first **Mechanism** you'll encounter on your journey, used to craft **Basic Machinery**,
 <details>
