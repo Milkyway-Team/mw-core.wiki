@@ -26,7 +26,7 @@ style C1 fill:#94ff70
 
 
 ```
-Whenever the chart splits the top is the main path and bottom is optional.
+Whenever the chart splits the top is the main path and bottom is optional. 
 
 
 
@@ -121,6 +121,7 @@ The **Presicion Mechanism** is manditory for progress in the pack, with this you
 - Steam Engine
 
 ```
+
 
 </details>
 
