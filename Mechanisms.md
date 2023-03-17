@@ -1,26 +1,33 @@
 Create: Milkyway introduces many **Mechanisms** to make progression harder.
 # Main Mechanisms
 ## Basic Mechanism
-The first **Mechanism** you'll encounter on your journey, used to craft **Basic Machinery**, such as:
-* All Bearings
-* Encased Fan
-* Mechanical Press
-* Deployer
-* Portable Storage Interface
-* Clutch
-* Gearshift
-* Adjustable Chain Gearshift
-* Stressometer/Speedometer
-* Millstone
-* Cuckoo Clock
-* Mechanical Saw
-* Mechanical Drill
-* Schematicannon
+The first **Mechanism** you'll encounter on your journey, used to craft **Basic Machinery**,
+<details>
+<summary> With the basic mechanism you can craft: </summary>
 
-The **Basic Mechanism** can be crafted in the **Crafting Table** and later built in a **Sequenced Assembly**
+```
+- Millstone
+- Mechanical Saw
+- Rope Pulley
+- Mechanical Mixer
+- Encased Fan
+- Mechanical Press
+- Mechanical Drill
+- Deployer
+- Precision Mechanism
+- Copper Mechanism
+```
+</details>
+
+The **Basic Mechanism** can be crafted in the **Crafting Table** and later built in a **Sequenced Assembly**, there is also a chance you 
+will find this mechanism on chests (generated loot) and trading. This mechanism is the easiest one to automate with little steps.
+
 
 ## Copper Mechanism
-An extra **Mechanism** you'll need to make to create **Copper Machinery**, such as:
+Another **Mechanism** you'll need to progress in the pack and to make **Copper Machinery**,
+<details>
+<summary> With this copper mechanism you can craft: </summary>
+```
 * Spout
 * Fluid Tank
 * Item Drain
@@ -31,6 +38,8 @@ An extra **Mechanism** you'll need to make to create **Copper Machinery**, such 
 * Fluid Valve
 * Smart Fluid Pipe
 * Fluid Cell Frame
+```
+</details>
 
 The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Basic Mechanism** as a base.
 
