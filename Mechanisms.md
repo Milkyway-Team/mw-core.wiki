@@ -16,36 +16,61 @@ The first **Mechanism** you'll encounter on your journey, used to craft **Basic 
 - Deployer
 - Precision Mechanism
 - Copper Mechanism
+- Heat Engine 
 ```
+
 </details>
 
 The **Basic Mechanism** can be crafted in the **Crafting Table** and later built in a **Sequenced Assembly**, there is also a chance you 
-will find this mechanism on chests (generated loot) and trading. This mechanism is the easiest one to automate with little steps.
+will find this mechanism on **Chests** (generated loot) and **Trading**. This mechanism is the easiest one to automate with little steps.
 
 
 ## Copper Mechanism
-Another **Mechanism** you'll need to progress in the pack and to make **Copper Machinery**,
+Another **Mechanism** you'll need to progress in the pack and to make **Copper Machinery**, in order to make this mechanism you will need to **alloy** some materials, you can find how to alloy early in the wiki.
 <details>
 <summary> With this copper mechanism you can craft: </summary>
+
 ```
-* Spout
-* Fluid Tank
-* Item Drain
-* Disenchanter
-* Copier
-* Portable Fluid Interface
-* Hose Pulley
-* Fluid Valve
-* Smart Fluid Pipe
-* Fluid Cell Frame
+- Spout
+- Fluid Tank
+- Item Drain
+- Disenchanter 
+- Portable Fluid Interface
+- Hose Pulley
+- Fluid Valve
+- Smart Fluid Pipe
+- Fluid Cell Frame
+- Mechanical Pump
+- Printer
+- Hydraulic Engine 
+
 ```
+
 </details>
 
 The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Basic Mechanism** as a base.
 
-# Choice Mechanisms
 ## Seared Mechanism
-Whilst technically not required for progression it is still useful to make. It is used in the creation of the Smeltery.
+
+Whilst technically not **required** for **progression** it is still **useful** to make. It is used in the creation of the **Smeltery**. 
+Find more about the **Smeltery** in the wiki
+
+<details>
+<summary> With this Seared Mechanism you can craft: </summary>
+
+```
+- Seared Drain
+- Seared Chute
+- Seared Duct
+- Smeltery Controller
+
+```
+
+</details>
+
+The **Seared Mechanism** is a very useful mechanism, it can be upgraded for the Scorched Mechanism.
+
+
 ## Scorched Mechanism
 The secondary Tinker's mechanism. Used to make the Foundry or Scorched Alloyer.
 ## Action Mechanism
