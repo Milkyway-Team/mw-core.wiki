@@ -1,4 +1,25 @@
 
+# Progression Of The Pack
+
+ In the flowchart below you can find how the modpack and its mechanisms in its order (may need to edit :/ )
+
+
+```mermaid
+flowchart LR
+    Z(The Start) --> A(Basic Mechanism) --> B(Precision Mechanism) --> C(Cobalt Mechanism) -- Ingot of Creativity --> D(Manyullyn Mechanism) --> E(The End)
+B--> B3(Refined Mechanism)
+A --> A1(Copper Mechanism)
+B --> B1(Seared Mechanism)
+B1 --> B2(Scorched Mechanism)
+C --> C1(Logic Mechanism)
+
+
+
+```
+
+
+
+
 # Main Mechanisms
 ![This image needs improvement!](https://cdn.discordapp.com/attachments/492425821185769492/1086367401978908792/Milkyway_thing.png)
 
