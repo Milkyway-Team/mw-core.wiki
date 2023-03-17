@@ -87,6 +87,48 @@ Another **Mechanism** you'll need to progress in the pack and to make **Copper M
 
 The **Copper Mechanism** has to be made in a **Sequenced Assembly** with a **Basic Mechanism** as a base.
 
+## Presicion Mechanism
+
+The **Presicion Mechanism** is manditory for progress in the pack, with this you'll unlock a better RPM generator and a lot of upgrades with this you will also unlock the **Optional Mechanisms**
+
+<details>
+<summary> With this Presicion Mechanism you can craft: </summary>
+
+```
+- Conductor's Caps
+- Mechanical Arm
+- Stockpile Switch
+- Weighted Ejector
+- Sequenced Gearshift
+- Train Station
+- Rotacion Speed Controller
+- Display Link
+- Display Board
+- Train Signal
+- Cart Assembler
+- Mechanical Crafter
+- Train Controls
+- Train Observer
+- Content Observer
+- Potato Cannon
+- Spout Gun
+- Extendo grip
+- Brass Drone
+- Wand Of Symmetry
+- Seared Mechanism
+- Cobalt Mechanism
+- Refined Mechanism
+- Steam Engine
+
+```
+
+</details>
+
+
+
+
+
+
 ## Seared Mechanism
 
 Whilst technically not **required** for **progression** it is still **useful** to make. It is used in the creation of the **Smeltery**. 
@@ -110,5 +152,5 @@ The **Seared Mechanism** is a very useful mechanism, it can be upgraded for the 
 
 ## Scorched Mechanism
 The secondary Tinker's mechanism. Used to make the Foundry or Scorched Alloyer.
-## Action Mechanism
+## Action Mechanism (IN THE WORKS)
 This mechanism is for weapons and warfare. It is once again, not required for progression but if you want to start conflicts then go ahead and start assembling!
