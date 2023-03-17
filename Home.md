@@ -1,4 +1,7 @@
-Welcome to the Create: Milkyway wiki!
+![](https://media.discordapp.net/attachments/995459320286281728/1008350732237406238/milkyway_plaque1.png?width=824&height=329)
+
+Welcome to the milkyway-core wiki. This is a mod for a [modpack](https://www.curseforge.com/minecraft/modpacks/milkyway) with a lot of texture and recipe changes. This wiki is not final and is on progress
+
 
 [Mining and Acquiring Minerals](https://github.com/pouffy/mw-core/wiki/Mining-and-acquiring-%E2%9C%A8minerals%E2%9C%A8)
 
