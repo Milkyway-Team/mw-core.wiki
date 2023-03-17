@@ -7,10 +7,7 @@ There are 2 conditions that may affect the way how you do the recipe:
 * Will it **consume** the fluid?
 * Will it accept the fluid **source**?
 
-
-
-
-
+This conditions can be seen upon hovering your mouse into the fluid
 
 
 
@@ -21,7 +18,7 @@ There are 2 conditions that may affect the way how you do the recipe:
 
 Here is an example recipe using the datapack format
 
-```
+```ruby
 {
   "type": "mw_core:soaking",
   "ingredient": {
