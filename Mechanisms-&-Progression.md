@@ -3,20 +3,30 @@
 
  In the flowchart below you can find how the modpack and its mechanisms in its order (may need to edit :/ )
 
-
 ```mermaid
+%%{ init: { 'flowchart': { 'curve': 'basis' } } }%%
 flowchart LR
-    Z(The Start) --> A(Basic Mechanism) --> B(Precision Mechanism) --> C(Cobalt Mechanism) -- Ingot of Creativity --> D(Manyullyn Mechanism) --> E(The End)
+    Z{The Start} --> A(Basic Mechanism) --> B(Precision Mechanism) --> C(Cobalt Mechanism) -- Ingot of Creativity --> D(Manyullyn Mechanism) --> E{The End}
 B--> B3(Refined Mechanism)
 A --> A1(Copper Mechanism)
 B --> B1(Seared Mechanism)
 B1 --> B2(Scorched Mechanism)
 C --> C1(Logic Mechanism)
 
+style Z fill:#f9f
+style A fill:#b59479
+style A1 fill:#ff9e54
+style B fill:#fff654
+style C fill:#5490ff
+style B3 fill:#9c9c9c
+style B1 fill:#5e5e5e
+style B2 fill:#7d645a
+style D fill:#d759de
+style C1 fill:#94ff70
 
 
 ```
-
+Whenever the chart splits the top is the main path and bottom is optional.
 
 
 
