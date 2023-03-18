@@ -3,7 +3,7 @@
 Welcome to the milkyway-core wiki. This is a mod for a [modpack](https://www.curseforge.com/minecraft/modpacks/milkyway) with a lot of texture and recipe changes. This wiki is not final and is on progress
 
 
-[Mining and Acquiring Minerals](https://github.com/pouffy/mw-core/wiki/Mining-and-acquiring-%E2%9C%A8minerals%E2%9C%A8)
+[Mining and Acquiring Minerals](https://github.com/Milkyway-Team/mw-core/wiki/Mining-and-Passively-acquiring-%E2%9C%A8minerals%E2%9C%A8)
 
 [Melting Recipe Additions](https://github.com/pouffy/mw-core/wiki/Melting-Recipe-Additions)
 
