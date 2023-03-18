@@ -4,13 +4,16 @@
 
 There are 2 **conditions** that may affect the way how you do the **recipe**:
 
+
+
 * Will it **consume** the fluid?
 * Will it accept the fluid **source**?
 
 This conditions can be seen upon **hovering** your mouse into the fluid
 
+Soaking Showcase
 
-
+[![Vid](https://user-images.githubusercontent.com/96541484/226074021-9b85ae20-83c1-44df-85d9-46cd64904fc5.mp4)](https://user-images.githubusercontent.com/96541484/226074021-9b85ae20-83c1-44df-85d9-46cd64904fc5.mp4")
 
 
 
