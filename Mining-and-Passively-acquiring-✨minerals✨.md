@@ -12,7 +12,7 @@ The **Scorched Alloyer** requires a [**Scorched Mechanism**](https://github.com/
 Alternatively, you can use a **Mechanical Mixer** to mix molten metals with a **Basin** and **Blaze Burner**
 **NOTE:**Only alloys with an input of 2 metals work in the **Basin**. Anything more advanced requires an **Alloyer** or **Smeltery**
 
-# Crushing Your Minerals
+## Crushing Your Minerals
 **Crushing Wheels** are a very useful pair of items. They can allow a boost in production of minerals, including ores without a Raw Ore drop.
 ## Crushing Metals
 Metals have **Raw Ores** and thus can already be crushed. But alas, that wasn't enough, so, I added extra outputs to the crushing of metals.
@@ -24,8 +24,23 @@ Crushing Minerals now outputs a new type of crushed ore: Rocky Crushed Ore! Thes
 ## Dusts
 All **Crushed Ores** can be further crushed into **Dusts**. **Dusts** can be **Melted** into their **Molten Metal** or **Smelted/Blasted** into their **Mineral**
 
-# Refining
+## Refining
 **Molten Metals** can be refined in a **Refinery**.
 This separates the **Metal** into two other **Metals** and has a 75% chance to return a crushed variant of the input **Molten Metal**.
+
+# Passive Resources
+
+**Minerals** can be obtained by **not** **mining**, there is many ways to get **passive Resources**, here is a list of examples:
+
+- Washing gravel to get **Iron**
+- Washing soul sand to get **Gold** & **Quartz**
+- Washing red sand to get **Gold**
+- A bunch of **resources** can be obtained by using a **Refinery**
+- Crushing scoria to get **Silver**
+- Crushing schoria to get **Lead**
+- Crushing jasper to get **Tin**
+- Crushing limestone to get **Nickel**
+
+
 
 
