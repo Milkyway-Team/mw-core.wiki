@@ -30,16 +30,16 @@ This separates the **Metal** into two other **Metals** and has a 75% chance to r
 
 # Passive Resources
 
-**Minerals** can be obtained by **not** **mining**, there is many ways to get **passive Resources**, here is a list of examples:
+**Minerals** can be obtained **Passively**, there is many ways to get **passive Resources**, here is a list of examples:
 
-- Washing gravel to get **Iron**
-- Washing soul sand to get **Gold** & **Quartz**
-- Washing red sand to get **Gold**
+- Washing **Gravel** to get **Iron**
+- Washing **Soul Sand** to get **Gold** & **Quartz**
+- Washing **Red Sand** to get **Gold**
 - A bunch of **resources** can be obtained by using a **Refinery**
-- Crushing scoria to get **Silver**
-- Crushing schoria to get **Lead**
-- Crushing jasper to get **Tin**
-- Crushing limestone to get **Nickel**
+- Crushing **Scoria** to get **Silver**
+- Crushing **Scorchia** to get **Lead**
+- Crushing **Jasper** to get **Tin**
+- Crushing **Limestone** to get **Nickel**
 
 
 
