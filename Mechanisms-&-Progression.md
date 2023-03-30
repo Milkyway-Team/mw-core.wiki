@@ -31,7 +31,6 @@ Whenever the chart splits the top is the main path and bottom is optional.
 
 
 # Main Mechanisms
-![This image needs improvement!](https://cdn.discordapp.com/attachments/492425821185769492/1086367401978908792/Milkyway_thing.png)
 
 
 
@@ -155,3 +154,20 @@ The **Seared Mechanism** is a very useful mechanism, it can be upgraded for the 
 The secondary Tinker's mechanism. Used to make the Foundry or Scorched Alloyer.
 ## Action Mechanism (IN THE WORKS)
 This mechanism is for weapons and warfare. It is once again, not required for progression but if you want to start conflicts then go ahead and start assembling!
+
+
+
+## Cobalt Mechanism
+
+The **Cobalt Mechanism** is yet another mechanism that focuses on the Thermal Series and on a lot of machines,
+
+<details>
+<summary> With the Cobalt Mechanism you can craft: </summary>
+
+- NOT FINISHED
+</details>
+
+## Logic Mechanism
+
+The **Logic Mechanism** is an optional mechanism that gives you access to [AE2](https://appliedenergistics.github.io/), upon that you can autocraft, have a storage network and make automation easier. 
+
