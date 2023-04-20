@@ -16,8 +16,8 @@
  * In the mw-core it will remove the recipes, melt the nuggets and cast it or you can compact it in a heated blaze burner
 </details>
 <details>
-<summary>How do I automate </summary>
+<summary>??? </summary>
 
- * In the mw-core it will remove the recipes, melt the nuggets and cast it or you can compact it in a heated blaze burner
+ ???
 </details>
 
